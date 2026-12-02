@@ -44,8 +44,8 @@ nestgate = ["dep:ureq"]
 # Validated against barraCuda v0.4.0 (workspace current).
 # Path dep for local development; CI should pin to a known-good rev.
 # barracuda-core is required for barraCuda's internal feature resolution.
-barracuda-core = { path = "../../../primals/barraCuda/crates/barracuda-core", default-features = false, optional = true }
-barracuda = { path = "../../../primals/barraCuda/crates/barracuda", default-features = false, optional = true }
+barracuda-core = { path = "../../../ecoPrimals/barraCuda/crates/barracuda-core", default-features = false, optional = true }
+barracuda = { path = "../../../ecoPrimals/barraCuda/crates/barracuda", default-features = false, optional = true }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
